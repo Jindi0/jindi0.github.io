@@ -1,0 +1,26 @@
+# Team members shown on the Team page (/team/).
+#
+# Add one entry per person under `current` or `alumni`. Only `name` is required.
+#   name:     Full name
+#   role:     e.g. PhD Student, MS Student, Undergraduate Researcher
+#   years:    e.g. "2025 – present" or "2023 – 2025"
+#   photo:    file name inside assets/img/team/ (square works best); leave out to show initials
+#   research: short research interests
+#   website / github / linkedin / email: optional links
+#   next:     (alumni only) where they went after graduating
+#   note:     optional extra line, e.g. an award or paper
+
+current:
+  - name: Shivani Nyamgouda
+    role: Master's Student
+    # photo: shivani.jpg
+
+  - name: Devesh Vedantha
+    role: Undergraduate Student
+    # photo: devesh.jpg
+
+  - name: Nabiha Islam
+    role: High School Student
+    # photo: nabiha.jpg
+
+alumni: []
