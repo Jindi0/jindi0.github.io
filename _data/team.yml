@@ -1,26 +1,51 @@
-# Team members shown on the Team page (/team/).
+# Team page (/team/) content.
 #
-# Add one entry per person under `current` or `alumni`. Only `name` is required.
-#   name:     Full name
-#   role:     e.g. PhD Student, MS Student, Undergraduate Researcher
-#   years:    e.g. "2025 – present" or "2023 – 2025"
-#   photo:    file name inside assets/img/team/ (square works best); leave out to show initials
-#   research: short research interests
-#   website / github / linkedin / email: optional links
-#   next:     (alumni only) where they went after graduating
-#   note:     optional extra line, e.g. an award or paper
+# `sections` are shown in order; a section with no members is hidden.
+# Member fields (only `name` is required):
+#   name:      Full name
+#   position:  line under the name, e.g. "Master's Student @ DePaul, 09/2025 - Present"
+#   photo:     file name inside assets/img/team/ (portrait ~4:5 works best); leave out to show initials
+#   bio:       short paragraph
+#   email / website / github (username) / linkedin (full URL) / scholar (Google Scholar user id): optional links
+#   location:  optional office / address line
 
-current:
-  - name: Shivani Nyamgouda
-    role: Master's Student
-    # photo: shivani.jpg
+intro: >-
+  I am fortunate to work with a talented group of students. Learn more about
+  their backgrounds and research below.
 
-  - name: Devesh Vedantha
-    role: Undergraduate Student
-    # photo: devesh.jpg
+sections:
+  - title: Principal Investigator
+    members:
+      - name: Jindi Wu
+        position: Assistant Professor, School of Computing, DePaul University
+        photo: jindi.png
+        bio: >-
+          I am an Assistant Professor at DePaul University. My research focuses on
+          quantum computing and its intersection with machine learning, security,
+          and privacy, with emphasis on quantum machine learning, error modeling
+          and mitigation, and circuit compilation.
+        github: jindi0
+        linkedin: https://www.linkedin.com/in/jindi-wu-130714175
+        scholar: LVHh5PIAAAAJ
+        location: CDM 836, 243 S Wabash Ave, Chicago, IL 60604
 
-  - name: Nabiha Islam
-    role: High School Student
-    # photo: nabiha.jpg
+  - title: Master's Students
+    members:
+      - name: Shivani Nyamgouda
+        position: Master's Student @ DePaul
+        # photo: shivani.jpg
 
-alumni: []
+  - title: Undergraduate Students
+    members:
+      - name: Devesh Vedantha
+        position: Undergraduate Student @ DePaul
+        # photo: devesh.jpg
+
+  - title: High School Students
+    members:
+      - name: Nabiha Islam
+        position: High School Student
+        # photo: nabiha.jpg
+
+  - title: Alumni
+    members: []
