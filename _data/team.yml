@@ -44,8 +44,13 @@ sections:
   - title: High School Students
     members:
       - name: Nabiha Islam
-        position: High School Student
-        # photo: nabiha.jpg
+        position: High School Student @ Stuyvesant High School
+        photo: nabiha.jpg
+        bio: >-
+          Hi! My name is Nabiha Islam and I am a senior at Stuyvesant High School.
+          My research concerns reliability-sensitivity testing for quantum error
+          correction, and I enjoy discovering new ways to improve my research skills.
+          In my free time, I like to read about real-world issues and critical theory.
 
   - title: Alumni
     members: []

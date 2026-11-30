@@ -20,7 +20,7 @@ nav_order: 3.5
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
   }
   .team-photo {
-    flex: 0 0 150px; width: 150px; min-height: 180px; object-fit: cover;
+    flex: 0 0 150px; width: 150px; min-height: 180px; object-fit: cover; object-position: center 20%;
     display: flex; align-items: center; justify-content: center;
     background: var(--global-theme-color); color: #fff; font-size: 2.4rem; font-weight: 300;
   }
