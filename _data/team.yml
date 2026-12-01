@@ -49,7 +49,12 @@ sections:
     members:
       - name: Devesh Vedantha
         position: Undergraduate Student @ DePaul
-        # photo: devesh.jpg
+        photo: devesh.jpg
+        bio: >-
+          Hi! I'm Devesh, an undergraduate student studying Mathematics at DePaul
+          University. My research interests broadly span quantum dynamics and quantum
+          machine learning, with an emphasis on creating real commercial value through
+          quantum algorithms.
 
   - title: High School Students
     members:
