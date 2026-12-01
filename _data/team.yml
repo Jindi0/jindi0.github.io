@@ -33,7 +33,17 @@ sections:
     members:
       - name: Shivani Nyamgouda
         position: Master's Student @ DePaul
-        # photo: shivani.jpg
+        photo: shivani.jpg
+        bio: >-
+          I'm a Master's student in Computer Science at DePaul University, where I work
+          as a Graduate Research Assistant under the guidance of Dr. Jindi Wu. I am
+          honored to have received the Graduate Research Assistant Award for the
+          2025–26 academic year. My research focuses on developing a quantum Generative
+          Adversarial Network (QGAN) for drug discovery, specifically targeting HCNT1
+          inhibitors. I hold a Bachelor's degree in Computer Engineering from India and
+          previously worked as a Software Developer at Fricentric, where I developed an
+          LLM-powered chatbot. My interests span quantum and classical machine learning,
+          with a focus on applying these technologies to real-world scientific challenges.
 
   - title: Undergraduate Students
     members:
